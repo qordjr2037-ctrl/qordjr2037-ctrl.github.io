@@ -6,5 +6,6 @@ Sitemap: https://qordjr2037-ctrl.github.io/daily-math-worksheet/sitemap.xml
 Sitemap: https://qordjr2037-ctrl.github.io/ielts-band-score-tools/sitemap.xml
 Sitemap: https://qordjr2037-ctrl.github.io/b2b-free-tools/sitemap.xml
 Sitemap: https://qordjr2037-ctrl.github.io/workflow-playbooks/sitemap.xml
+Sitemap: https://qordjr2037-ctrl.github.io/jasoseo-char-counter/sitemap.xml
 
 #DaumWebMasterTool:ac062fa4e44f522019e1453ae6028acba20d946b2ae552d48908d4e94d502de0:arGxi2t6C59i6ialfzgqEw==
